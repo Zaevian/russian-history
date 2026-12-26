@@ -1,60 +1,40 @@
 # RussiaHistory.org
 
-A world-class, scholarly digital reference for the entire history of Russia — from the pre-state period through the present day.
+An interactive digital reference for Russian history, spanning the pre-state period through the modern era. Built as a structured, citation-oriented reading and exploration platform with interactive dynasty genealogy trees, historical map datasets, and chapter-based MDX content.
 
-Built to the standard of a 5-star university textbook, with every major claim backed by multiple prominent historians and explicit treatment of historiographical debates.
+Live demo: https://russian-history-kappa.vercel.app
 
-## Status
+## Features
 
-**Current Phase:** PR 1 — Repository Foundation & Media Pipeline
+- Structured historical chapters organized in MDX and validated schemas
+- Interactive Rurikid and Romanov genealogy trees with lineage highlighting and dynasty switching
+- Historical map JSON datasets (such as Kievan Rus 1050 and Muscovy 1500)
+- Reader shell built with reduced-motion accessibility and clean typography
 
-This project is being built according to the detailed implementation plan in:
+## Tech Stack
 
-**`design-artifacts/design-doc-08f36848.md`**
-
-All visual assets, prompts, and production rules live in:
-- `design-artifacts/visual-assets-tracker.md`
-- `assets/visuals/` (with `.meta.json` files)
-
-## Philosophy (Non-negotiable)
-
-- Text + citations = the knowledge
-- Images and videos = purely complementary atmosphere and memory aids
-- Never sensationalist. Never a substitute for scholarship.
-
-See Appendix D of the design document for the full visual philosophy and reserved slots.
-
-## Tech Stack (per design)
-
-- Next.js 15 (App Router + Turbopack)
-- TypeScript (strict)
-- Tailwind 4 + shadcn/ui
-- Framer Motion (tasteful, scholarly, reduced-motion first)
-- Zod for all schemas
-- Self-hosted Typesense (hybrid search)
+- Next.js 15 (App Router)
+- TypeScript
+- Tailwind CSS 4
+- Framer Motion
+- Zod schemas
 - pnpm
 
-## Getting Started
+## Local Development
 
 ```bash
 pnpm install
 pnpm dev
 ```
 
-## Project Structure (Early)
+## Project Structure
 
-- `content/` — MDX source (Git is the source of truth)
-- `data/` — Structured data (maps, genealogy, schemas, etc.)
-- `assets/visuals/` — All complementary images/videos + `.meta.json`
-- `components/` — Reader shell, maps, trees, timelines, etc.
-- `design-artifacts/` — Authoritative design document + generated visuals + tracker
+- `app/` - Next.js App Router pages and layouts
+- `components/` - Reader UI, genealogy tree, maps, and navigation components
+- `content/` - Historical MDX chapters and reference content
+- `data/` - Structured JSON data for dynasties, maps, and Zod schemas
+- `design-artifacts/` - Architecture notes and visual asset planning documents
 
-## License & Contribution
+## Development Note
 
-Core content will be CC-BY-NC-SA.
-
-See the design document for the full PR plan, governance model, and contribution process.
-
----
-
-This is a long-term scholarly project. Content velocity is the #1 risk. Quality over speed. Always.
+This project was developed with AI-assisted coding workflows, with human direction, editorial review, and iterative testing.
